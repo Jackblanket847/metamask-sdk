@@ -60,7 +60,7 @@
     "test:e2e:android:ci": "cd e2e && yarn test:android:browserstack"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.5",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-syntax-flow": "^7.21.4",
     "@babel/plugin-transform-react-jsx": "^7.21.5",
     "@biomejs/biome": "2.0.0",
